@@ -1,0 +1,18 @@
+.navbarContainer {
+  height: 50px;
+  display: flex;
+  padding: 0 20px;
+  background: black;
+  margin-bottom: 30px;
+  justify-content: right;
+}
+.linkContainer {
+  width: 240px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.link {
+  color: azure;
+  text-decoration: none;
+}
